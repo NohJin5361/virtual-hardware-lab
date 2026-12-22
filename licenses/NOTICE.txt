@@ -2,8 +2,9 @@ Virtual Hardware Lab — Materials used and licenses
 =====================================================
 
 Trademarks
-This program is not made, endorsed or sponsored by Arduino S.r.l.
+This program is not made, endorsed or sponsored by Arduino S.r.l. or Espressif Systems.
 Arduino® and UNO are trademarks of Arduino S.r.l. (Arduino® is a trademark of Arduino S.r.l.)
+ESP32 and Espressif are trademarks of Espressif Systems (Shanghai) Co., Ltd.
 The names are used only to say which boards the exercises are compatible with.
 
 Files derived from hardware design material
@@ -12,15 +13,27 @@ Files derived from hardware design material
    License: Creative Commons Attribution-ShareAlike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/legalcode
    Changes: traces, pads, pin names and part positions were extracted from the design files and turned into images and 3D models. The maker's logo and name are not included.
    These files may be reused under the same license (CC BY-SA 4.0).
-2. models/kit/*.glb (except uno-r4-parts.glb above)
+2. models/kit/*.glb (except uno-r4-parts.glb above and ESP32-*.glb below)
    Source: KiCad packages3D https://gitlab.com/kicad/libraries/kicad-packages3D
    License: CC BY-SA 4.0, with the KiCad library exception https://www.kicad.org/libraries/license/
    Changes: STEP files were converted to triangle meshes (GLB) and re-centred.
    These files may be reused under the same license (CC BY-SA 4.0).
-3. models/props/*.glb
+3. models/props/*.glb (except person.glb below)
    Source: Poly Haven https://polyhaven.com
    License: CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
    Changes: texture size and polygon count were reduced.
+4. models/kit/ESP32-*.glb, and the size and pin positions of the ESP32 boards
+   Source: Espressif KiCad Libraries https://github.com/espressif/kicad-libraries
+   License: CC BY-SA 4.0, with the KiCad library exception
+   Changes: STEP files were converted to triangle meshes (GLB), hidden parts were removed and materials reassigned. Logos and certification marks are not included.
+   These files may be reused under the same license (CC BY-SA 4.0).
+5. env/studio_small_08.hdr
+   Source: Poly Haven https://polyhaven.com/a/studio_small_08
+   License: CC0 1.0
+6. models/props/person.glb
+   Source: base body and clothes by the MakeHuman community (makehuman_system_assets) https://github.com/makehumancommunity/makehuman
+   License: CC0 1.0
+   Changes: an adult male shape was set, a suit and shoes were fitted, the skeleton and polygon count were reduced, and everything was made plain white.
 
 Libraries and fonts (full texts are the files in this folder)
 @capacitor/android 6.2.0 — MIT
