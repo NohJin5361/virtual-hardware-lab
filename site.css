@@ -38,15 +38,9 @@ h1 em { font-style: normal; color: var(--brand); }
 .btn.ghost { background: var(--field); color: var(--text); }
 .btn.ghost:hover { background: #2a2a2e; }
 
-/* 화면 그림과 그 둘레의 표지 */
+/* 앱이 움직이는 영상 */
 .stage { position: relative; max-width: 1180px; margin: clamp(44px, 6vw, 84px) auto 0; }
-.stage img { height: auto; border-radius: clamp(12px, 2vw, 22px); box-shadow: 0 40px 120px rgba(34, 180, 124, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.07); }
-.tag { position: absolute; z-index: 1; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(21, 21, 23, 0.92); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 12px 32px rgba(0, 0, 0, 0.5); font-family: var(--tech); font-size: 14px; font-weight: 600; letter-spacing: 0.01em; white-space: nowrap; }
-.tag::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brand); }
-.t1 { left: -1.5%; top: 12%; }
-.t2 { right: -1.5%; top: 24%; }
-.t3 { left: 2%; bottom: 12%; }
-.t4 { right: 3%; bottom: 9%; }
+.stage video { display: block; width: 100%; height: auto; background: #cbcac7; border-radius: clamp(12px, 2vw, 22px); box-shadow: 0 40px 120px rgba(34, 180, 124, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.07); }
 
 /* ── 흐르는 띠 ── */
 .belt { margin-top: clamp(56px, 8vw, 110px); padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, 0.08); border-bottom: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden; }
@@ -95,7 +89,6 @@ footer a { text-decoration: underline; }
 
 @media (max-width: 720px) {
   .steps, .grid, .grid.two { grid-template-columns: 1fr; }
-  .tag { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .run, .led { animation: none; }

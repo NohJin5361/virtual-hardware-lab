@@ -31,11 +31,10 @@
     </div>
 
     <div class="stage">
-      <span class="tag t1" aria-hidden="true">digitalWrite(13, HIGH)</span>
-      <span class="tag t2" aria-hidden="true">Servo 90°</span>
-      <span class="tag t3" aria-hidden="true">Blocks</span>
-      <span class="tag t4" aria-hidden="true">C++ · 9600 baud</span>
-      <img src="assets/screen.png" alt="A board and a breadboard on the workbench with code running" width="1834" height="1095" />
+      <video poster="assets/demo.jpg" width="1600" height="900" autoplay muted loop playsinline preload="metadata" aria-label="The app running: a car follows a line, knocks candles off a desk, lights change color, and a traffic light runs from code">
+        <source src="assets/demo-small.mp4" type="video/mp4" media="(max-width: 720px)" />
+        <source src="assets/demo.mp4" type="video/mp4" />
+      </video>
     </div>
   </section>
 
@@ -47,7 +46,7 @@
   </div>
 
   <section class="nums">
-    <div><b>98</b><span>Examples</span></div>
+    <div><b>86</b><span>Examples</span></div>
     <div><b>50+</b><span>Parts</span></div>
     <div><b>$0</b><span>Free</span></div>
   </section>
@@ -78,9 +77,15 @@
 <footer>
   <img src="assets/logo-horizontal.svg" alt="Virtual Hardware Lab" height="20" />
   <p>Not made, endorsed or sponsored by Arduino S.r.l. or Espressif Systems. Arduino® and UNO are trademarks of Arduino S.r.l., and ESP32 and Espressif are trademarks of Espressif Systems (Shanghai) Co., Ltd. The names are used here only to say which boards the exercises are compatible with.</p>
-  <p>Some board artwork and part models are derived from Arduino's published design files, the KiCad 3D library and Espressif's KiCad libraries (CC BY-SA 4.0), and from Poly Haven and MakeHuman (CC0). <a href="licenses/NOTICE.txt">License notices</a></p>
+  <p>Some board artwork and part models are derived from Arduino's published design files, the KiCad 3D library and Espressif's KiCad libraries (CC BY-SA 4.0), and from Poly Haven, ambientCG and MakeHuman (CC0). <a href="licenses/NOTICE.txt">License notices</a></p>
   <p>Fonts: Pretendard, Space Grotesk (SIL OFL 1.1)</p>
 </footer>
-
+<script>
+  // 움직임을 줄이도록 설정한 사람에게는 저절로 틀지 않고 재생 단추를 보여 준다
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const v = document.querySelector('video');
+    v.autoplay = false; v.pause(); v.controls = true;
+  }
+</script>
 </body>
 </html>
